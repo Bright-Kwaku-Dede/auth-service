@@ -7,6 +7,7 @@
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
     "migrate": "node src/migrations/init.js"
+    
   },
   "dependencies": {
     "express": "^4.18.2",
@@ -22,6 +23,17 @@
   },
   "devDependencies": {
     "nodemon": "^3.0.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bright-kwaku-dede/auth-service.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bright-kwaku-dede/auth-service/issues"
+  },
+  "homepage": "https://github.com/bright-kwaku-dede/auth-service#readme"
 }
-
